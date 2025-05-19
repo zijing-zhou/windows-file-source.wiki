@@ -30,12 +30,17 @@ R1.4 Compute the SHA hash of the ISO file
 
 D1.1 set_iso_path function
 
+Set ISO file path
+
 D1.2 mount function
+
 Mount an ISO file as a virtual drive/partition
 
 D1.3 unmount function
+
 Unmount the virtual drive created from the ISO file
 
 D1.4 get_iso_sha
+
 Compute the SHA hash of the ISO file
 
