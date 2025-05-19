@@ -16,6 +16,6 @@ System Optimization: Provides insights for system footprint reduction by identif
 
 1. About ISO File
 
-1. 1. Mount an ISO file as a virtual drive/partition
-1. 2. Unmount the virtual drive created from the ISO file
-1. 3. Compute the SHA hash of the ISO file
+1.1 Mount an ISO file as a virtual drive/partition
+1.2 Unmount the virtual drive created from the ISO file
+1.3 Compute the SHA hash of the ISO file
