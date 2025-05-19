@@ -14,28 +14,28 @@ System Optimization: Provides insights for system footprint reduction by identif
 
 # Requirement 
 
-## 1. About ISO File
+## R1. About ISO File
 
-1.1 Set ISO file path
+R1.1 Set ISO file path
 
-1.2 Mount an ISO file as a virtual drive/partition
+R1.2 Mount an ISO file as a virtual drive/partition
 
-1.3 Unmount the virtual drive created from the ISO file
+R1.3 Unmount the virtual drive created from the ISO file
 
-1.4 Compute the SHA hash of the ISO file
+R1.4 Compute the SHA hash of the ISO file
 
 # Design
 
-## 2. IsoMounter Class
+## D1. IsoMounter Class
 
-2.1 set_iso_path function
+D1.1 set_iso_path function
 
-2.2 mount function
+D1.2 mount function
 Mount an ISO file as a virtual drive/partition
 
-2.3 unmount function
+D1.3 unmount function
 Unmount the virtual drive created from the ISO file
 
-2.4 get_iso_sha
+D1.4 get_iso_sha
 Compute the SHA hash of the ISO file
 
