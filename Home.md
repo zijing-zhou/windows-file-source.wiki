@@ -47,3 +47,7 @@ D1.4 get_iso_sha
 
 Compute the SHA hash of the ISO file
 
+
+# Install
+
+pip install python-libtorrent requests
