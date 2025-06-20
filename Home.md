@@ -7,6 +7,9 @@ Automated Deployment: Automatically downloads the latest Windows installation IS
 File Extraction & Tracking: Extracts all files from the installation media and virtual machine disk, enabling file-level comparison and tracking.
 Installation Footprint Analysis: Identifies which files are introduced during installation or update, including their source, method of acquisition, and exact time of creation or modification.
 
+## Considerations Regarding Software Licensing
+Considering that Windows system copyrights are protected by applicable laws, this project will prioritize using Windows Evaluation editions and strictly limit the validity period of virtual machines to within 90 days. For comparative analysis, unactivated official versions will also be used for short-term evaluation.
+
 ## Use Cases
 System Security Assurance: Verifies that the system remains in a secure state throughout installation and update processes.
 Patch Validation: Ensures all Windows updates and patches have been applied completely and correctly.
