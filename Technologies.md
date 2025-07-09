@@ -37,7 +37,7 @@ The goal is to track changes in installation files associated with various confi
 
 ### Installation file structure
 
-The data shows that a 5.3 GB [Windows installation file]((https://github.com/zijing-zhou/windows-file-source/blob/main/datasets/windows%2010/zh-cn_windows_10_business_editions_version_21h1_updated_sep_2021_x64_dvd_023d42d3.csv)) comprises only 904 files, which are probably extracted during the installation process.
+The data shows that a 5.3 GB [Windows installation file](https://github.com/zijing-zhou/windows-file-source/blob/main/datasets/windows%2010/zh-cn_windows_10_business_editions_version_21h1_updated_sep_2021_x64_dvd_023d42d3.csv) comprises only 904 files, which are probably extracted during the installation process.
 
 
 
