@@ -50,4 +50,9 @@ Compute the SHA hash of the ISO file
 
 # Install
 
-pip install python-libtorrent requests
+‌Download the SDK‌ from the official VirtualBox website, ensuring compatibility with your system version.
+‌Run the installation command‌ (e.g., for Python):
+.\VirtualBoxSDK-7.2.2-170484\sdk\installer\python>python vboxapisetup.py install
+
+
+
